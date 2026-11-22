@@ -38,11 +38,11 @@ const DEFAULT_CHANNELS = [
   {
     id: "sabiduria_estoica",
     name: "Sabiduría Estoica",
-    owner: "Nephew",
+    owner: "Hasaan Khokhar",
     handle: "@SabiduriaEstoica-z1n",
-    speaker: "Stoic Arstoo",
+    speaker: "Walter Riso",
     language: "es",
-    niche: "Filosofía Estoica & Disciplina",
+    niche: "Psicología, Autoestima & Relaciones",
     schedule_hours: 72,
     repo: "ayubkhokhar7733/channel-sabiduria-estoica",
     workflow: "repurpose.yml",
@@ -239,9 +239,17 @@ const DEFAULT_CLIENT_USERS = {
   },
   nephew: {
     id: "nephew",
-    name: "Nephew",
+    name: "Hasaan Khokhar",
     password: "estoica2026",
     magicKey: "nephew-sabiduria-estoica-6214",
+    isAdmin: false,
+    channels: ["sabiduria_estoica"]
+  },
+  hasaan: {
+    id: "hasaan",
+    name: "Hasaan Khokhar",
+    password: "estoica2026",
+    magicKey: "hasaan-sabiduria-estoica-2026",
     isAdmin: false,
     channels: ["sabiduria_estoica"]
   },
