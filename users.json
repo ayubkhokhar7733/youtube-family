@@ -138,5 +138,15 @@
     "channels": [
       "espacio_femenino"
     ]
+  },
+  "mente": {
+    "id": "mente",
+    "name": "Mente Femenina Member",
+    "password": "mente2026",
+    "magicKey": "mente-femenina-2026",
+    "isAdmin": false,
+    "channels": [
+      "mente_femenina"
+    ]
   }
 }

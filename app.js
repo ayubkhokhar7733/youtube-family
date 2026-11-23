@@ -213,6 +213,14 @@ const UPLOAD_CHUNK_SIZE = 1.5 * 1024 * 1024; // 1.5 MB raw per chunk (~2 MB in b
 
 // Client-side Users & Channel Permissions Directory
 const DEFAULT_CLIENT_USERS = {
+  mente: {
+    id: "mente",
+    name: "Mente Femenina Member",
+    password: "mente2026",
+    magicKey: "mente-femenina-2026",
+    isAdmin: false,
+    channels: ["mente_femenina"]
+  },
   ali: {
     id: "ali",
     name: "Ali Khan Ghaleja",
