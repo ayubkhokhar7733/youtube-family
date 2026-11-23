@@ -209,15 +209,23 @@ let selectedSpeakerFile = null;
 let isOwnerLocked = false;
 let currentUser = null;
 let authToken = null;
-const UPLOAD_CHUNK_SIZE = 3 * 1024 * 1024; // 3 MB raw per chunk (~4 MB in base64 to fit Vercel 4.5MB request limit)
+const UPLOAD_CHUNK_SIZE = 1.5 * 1024 * 1024; // 1.5 MB raw per chunk (~2 MB in base64, 100% safe within Vercel's 4.5MB request limit)
 
 // Client-side Users & Channel Permissions Directory
 const DEFAULT_CLIENT_USERS = {
+  ali: {
+    id: "ali",
+    name: "Ali Khan Ghaleja",
+    password: "ali2026",
+    magicKey: "ali-khan-ghaleja-2026",
+    isAdmin: false,
+    channels: ["espacio_femenino"]
+  },
   espacio: {
     id: "espacio",
-    name: "Espacio Femenino Member",
-    password: "espacio2026",
-    magicKey: "espacio-femenino-2026",
+    name: "Ali Khan Ghaleja",
+    password: "ali2026",
+    magicKey: "ali-khan-ghaleja-2026",
     isAdmin: false,
     channels: ["espacio_femenino"]
   },
@@ -390,26 +398,75 @@ function arrayBufferToBase64(buffer) {
 }
 
 async function imageFileToJpegBase64(file) {
-  if (file.type === "image/jpeg" || /\.jpe?g$/i.test(file.name)) {
-    const buf = await file.arrayBuffer();
-    return arrayBufferToBase64(buf);
-  }
+  // Always normalize/compress thumbnails to YouTube standard (1280x720, max 1280px) to prevent HTTP 413
   return new Promise((resolve, reject) => {
     const img = new Image();
     const objectUrl = URL.createObjectURL(file);
     img.onload = () => {
       URL.revokeObjectURL(objectUrl);
       const canvas = document.createElement("canvas");
-      canvas.width = img.naturalWidth || 1280;
-      canvas.height = img.naturalHeight || 720;
+      let w = img.naturalWidth || 1280;
+      let h = img.naturalHeight || 720;
+      const maxDim = 1280;
+      if (w > maxDim || h > maxDim) {
+        if (w > h) {
+          h = Math.round((h * maxDim) / w);
+          w = maxDim;
+        } else {
+          w = Math.round((w * maxDim) / h);
+          h = maxDim;
+        }
+      }
+      canvas.width = w;
+      canvas.height = h;
       const ctx = canvas.getContext("2d");
-      ctx.drawImage(img, 0, 0);
-      const dataUrl = canvas.toDataURL("image/jpeg", 0.92);
+      ctx.drawImage(img, 0, 0, w, h);
+      const dataUrl = canvas.toDataURL("image/jpeg", 0.88);
       resolve(dataUrl.split(",")[1]);
     };
     img.onerror = () => {
       URL.revokeObjectURL(objectUrl);
       reject(new Error("Could not decode selected thumbnail image."));
+    };
+    img.src = objectUrl;
+  });
+}
+
+async function processCutoutToBase64(file) {
+  // If transparent PNG is already small (< 1.5 MB), keep raw buffer
+  if (file.size <= 1.5 * 1024 * 1024) {
+    const buf = await file.arrayBuffer();
+    return arrayBufferToBase64(buf);
+  }
+  // High-res cutout: downscale on transparent canvas to max 1200x1200 to prevent HTTP 413
+  return new Promise((resolve, reject) => {
+    const img = new Image();
+    const objectUrl = URL.createObjectURL(file);
+    img.onload = () => {
+      URL.revokeObjectURL(objectUrl);
+      const canvas = document.createElement("canvas");
+      let w = img.naturalWidth || 1200;
+      let h = img.naturalHeight || 1200;
+      const maxDim = 1200;
+      if (w > maxDim || h > maxDim) {
+        if (w > h) {
+          h = Math.round((h * maxDim) / w);
+          w = maxDim;
+        } else {
+          w = Math.round((w * maxDim) / h);
+          h = maxDim;
+        }
+      }
+      canvas.width = w;
+      canvas.height = h;
+      const ctx = canvas.getContext("2d");
+      ctx.drawImage(img, 0, 0, w, h);
+      const dataUrl = canvas.toDataURL("image/png");
+      resolve(dataUrl.split(",")[1]);
+    };
+    img.onerror = () => {
+      URL.revokeObjectURL(objectUrl);
+      reject(new Error("Could not decode speaker cutout image."));
     };
     img.src = objectUrl;
   });
@@ -828,8 +885,7 @@ async function uploadMediaAssets(owner, repo, vid, token, onStatus) {
 
   if (selectedSpeakerFile) {
     onStatus(`Uploading speaker cutout avatar for ${vid}...`);
-    const buf = await selectedSpeakerFile.arrayBuffer();
-    const speakerB64 = arrayBufferToBase64(buf);
+    const speakerB64 = await processCutoutToBase64(selectedSpeakerFile);
     await githubUpsertFile(
       owner,
       repo,
@@ -2047,8 +2103,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
       try {
         const [owner, repo] = activeChannel.repo.split("/");
-        const buf = await file.arrayBuffer();
-        const b64 = arrayBufferToBase64(buf);
+        const b64 = await processCutoutToBase64(file);
         await githubUpsertFile(
           owner,
           repo,
