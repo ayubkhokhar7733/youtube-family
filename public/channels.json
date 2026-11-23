@@ -161,6 +161,22 @@
       "is_public_repo": true,
       "color": "teal",
       "badge": "FAMILY"
+    },
+    {
+      "id": "espacio_femenino",
+      "name": "Espacio Femenino",
+      "owner": "Family",
+      "handle": "@EspacioFemeninoNilda",
+      "speaker": "Nilda Chiaraviglio",
+      "language": "es",
+      "niche": "Psicología Femenina, Pareja & Crecimiento",
+      "schedule_hours": 72,
+      "prime_time_utc": 16,
+      "repo": "ayubkhokhar7733/channel-espacio-femenino",
+      "workflow": "repurpose.yml",
+      "is_public_repo": true,
+      "color": "rose",
+      "badge": "FAMILY"
     }
   ]
 }

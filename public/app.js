@@ -6,6 +6,22 @@
 // Default channels fallback
 const DEFAULT_CHANNELS = [
   {
+    id: "espacio_femenino",
+    name: "Espacio Femenino",
+    owner: "Family",
+    handle: "@EspacioFemeninoNilda",
+    speaker: "Nilda Chiaraviglio",
+    language: "es",
+    niche: "Psicología Femenina, Pareja & Crecimiento",
+    schedule_hours: 72,
+    prime_time_utc: 16,
+    repo: "ayubkhokhar7733/channel-espacio-femenino",
+    workflow: "repurpose.yml",
+    is_public_repo: true,
+    color: "rose",
+    badge: "FAMILY"
+  },
+  {
     id: "esencia_femenina",
     name: "Esencia Femenina oficial",
     owner: "Family",
@@ -197,6 +213,14 @@ const UPLOAD_CHUNK_SIZE = 3 * 1024 * 1024; // 3 MB raw per chunk (~4 MB in base6
 
 // Client-side Users & Channel Permissions Directory
 const DEFAULT_CLIENT_USERS = {
+  espacio: {
+    id: "espacio",
+    name: "Espacio Femenino Member",
+    password: "espacio2026",
+    magicKey: "espacio-femenino-2026",
+    isAdmin: false,
+    channels: ["espacio_femenino"]
+  },
   esencia: {
     id: "esencia",
     name: "Esencia Femenina Member",
