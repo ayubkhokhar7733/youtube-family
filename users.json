@@ -121,9 +121,19 @@
   },
   "espacio": {
     "id": "espacio",
-    "name": "Despertar Emocional Member",
-    "password": "espacio2026",
-    "magicKey": "espacio-femenino-2026",
+    "name": "Ali Khan Ghaleja",
+    "password": "ali2026",
+    "magicKey": "ali-khan-ghaleja-2026",
+    "isAdmin": false,
+    "channels": [
+      "espacio_femenino"
+    ]
+  },
+  "ali": {
+    "id": "ali",
+    "name": "Ali Khan Ghaleja",
+    "password": "ali2026",
+    "magicKey": "ali-khan-ghaleja-2026",
     "isAdmin": false,
     "channels": [
       "espacio_femenino"

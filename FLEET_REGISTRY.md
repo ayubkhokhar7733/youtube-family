@@ -21,7 +21,7 @@
 | **Sabiduría Diaria** | Ayub (Main / Flagship) | `@sabiduriadiaria-g6p` | Dra. Nazareth Castellanos | `ayubkhokhar7733/youtube-motivational` | **App 1** |
 | **Sabiduría Estoica** | Hasaan Khokhar (Nephew) | `@SabiduriaEstoica-z1n` | Walter Riso | `ayubkhokhar7733/channel-sabiduria-estoica` | **App 2** |
 | **Sabiduría Femenina 2026** | Brother | `@SabiduriaFemenina2026` | Nilda Chiaraviglio | `ayubkhokhar7733/channel-sabiduria-femenina` | **App 2** |
-| **Espacio Femenino** | Family | `@EspacioFemeninoNilda` | Nilda Chiaraviglio | `ayubkhokhar7733/channel-espacio-femenino` | **App 2** |
+| **Despertar Emocional** | Ali Khan Ghaleja (Friend) | `@despertaremocionallec` | Nilda Chiaraviglio | `ayubkhokhar7733/channel-espacio-femenino` | **App 2** |
 | **Mejora Día a Día** | Zahid Khurshid | `@betterdaybyday0` | Dra. Nazareth Castellanos | `ayubkhokhar7733/channel-mejora-dia-a-dia` | **App 1** |
 | **El Arte de la Psique 2.0** | Shafqat Chadiyo | `@elartedelapsique2.0` | Carl Jung | `ayubkhokhar7733/channel-el-arte-psique` | **App 1** |
 | **Mente Libre** | Jam Irshad | `@mentelibre2027` | Walter Riso | `ayubkhokhar7733/channel-mente-libre` | **App 1** |

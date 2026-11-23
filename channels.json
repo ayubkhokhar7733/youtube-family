@@ -165,7 +165,7 @@
     {
       "id": "espacio_femenino",
       "name": "Despertar Emocional",
-      "owner": "Family",
+      "owner": "Ali Khan Ghaleja",
       "handle": "@despertaremocionallec",
       "speaker": "Nilda Chiaraviglio",
       "language": "es",
@@ -175,8 +175,8 @@
       "repo": "ayubkhokhar7733/channel-espacio-femenino",
       "workflow": "repurpose.yml",
       "is_public_repo": true,
-      "color": "rose",
-      "badge": "FAMILY",
+      "color": "teal",
+      "badge": "FRIEND",
       "channel_id": "UCgjRY6xBcT3ZJ7f8vcQBWeg"
     }
   ]
