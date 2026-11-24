@@ -62,6 +62,10 @@ GitHub Actions cloud runners (AWS us-east-1 / Azure datacenter IPs) are often bl
 * Never hardcode unmasked OAuth Client Secrets or Tokens in public markdown files (triggers GitHub Push Protection `GH013`).
 * Use `gh api` or `gh secret set` for remote operations to avoid Windows Git Credential Manager interactive modal freezes.
 
+### Rule 8: Never Hardcode `scopes=` in `youtube_uploader.py` + Pre-Flight OAuth Check
+* In `youtube_uploader.py`'s `get_youtube_client()`, **do not** pass `scopes=[...]` to `google.oauth2.credentials.Credentials(...)`. Uploader 2 OAuth tokens are issued with `youtube.upload` and `youtube.force-ssl` only; requesting bare `youtube` scope during refresh triggers `RefreshError: ('invalid_scope: Bad Request')`.
+* Always verify `youtube_uploader.get_youtube_client()` at the start of `pipeline.py` before rendering so any auth error fails in seconds instead of after 1+ hour.
+
 ---
 
 ## 3. Google Cloud OAuth Uploader Apps
@@ -121,3 +125,4 @@ Every repurposing repository requires these secrets configured in GitHub Actions
 | **2026-11-24** | Bugfix | **Fixed NameError on Hasaan's Repo**: Fixed `yt_meta` -> `yt_data` in `pipeline.py` thumbnail enhancer across all 4 repos. | Fixed & Deployed |
 | **2026-11-24** | Resilience | Added multi-model fallback (`llama-3.1-8b-instant`, `llama-3.3-70b-versatile`, `llama3-70b-8192`) in `metadata_generator.py`. | Fixed & Deployed |
 | **2026-11-24** | Architecture | Established `FLEET_BLUEPRINT.md`, `GEMINI.md`, and `AGENTS.md` as mandatory pre-execution rules. | Active |
+| **2026-11-24** | Bugfix | **Fixed `invalid_scope: Bad Request` across all 8 legacy repos**: Removed hardcoded `scopes=[...]` from `Credentials()` in `youtube_uploader.py` (`youtube-motivational`, `channel-sabiduria-estoica`, `channel-mejora-dia-a-dia`, `channel-el-arte-psique`, `channel-mente-libre`, `channel-mente-en-calma`, `channel-entre-fases`, `channel-nilda-inspira`) and added fail-fast OAuth pre-flight check to Hasaan's `pipeline.py`. | Fixed & Deployed |
