@@ -1,0 +1,123 @@
+# YouTube Automation Fleet — Master Blueprint & System State
+
+> **CRITICAL AGENT INSTRUCTION (ZERO-REGRESSION POLICY)**  
+> **READ THIS FILE FIRST** before making any code modifications, channel additions, or deployments.  
+> Every agent turn that introduces a new channel, code change, bugfix, or environment update **MUST append an entry to Section 6 (Chronological History & Changelog)** in this file. Never rely on in-context memory across conversation compaction cycles.
+
+---
+
+## 1. Production Architecture & Deployment URLs
+
+| Component | Value | Notes |
+| :--- | :--- | :--- |
+| **Fleet Studio Production URL** | **`https://youtube-family-two.vercel.app/`** | Hosted on **Vercel** connected to `ayubkhokhar7733/youtube-family`. Never confuse with clipped mobile URLs. |
+| **Local Fleet Dashboard Repo** | `d:\youtube-automation-flows\automation-family` | Upstream: `https://github.com/ayubkhokhar7733/youtube-family.git` |
+| **Local Channels Directory** | `d:\youtube-automation-flows\` | Holds all individual channel repositories and pipelines. |
+| **Google OAuth Redirect URI** | `http://localhost:8080/` | Standard callback for direct Google OAuth 2.0 exchange across all apps. |
+
+---
+
+## 2. Hard Architectural Rules & Guardrails
+
+To prevent regressions, the following rules are **immutable** and must be respected on every edit:
+
+### Rule 1: Always Read This Blueprint First
+Before writing code or triggering workflows, inspect `FLEET_BLUEPRINT.md` to verify variable names, secrets, repository paths, and active channel parameters.
+
+### Rule 2: Mandatory Syntax Compilation Check
+Never commit or push a Python file without compiling it first:
+```bash
+python -m py_compile <path_to_file.py>
+```
+*A single typo or unmatched bracket (e.g. `]`) crashes the entire GitHub Actions runner at startup.*
+
+### Rule 3: Safe Metadata Variable Referencing in `pipeline.py`
+In `run_pipeline`, the extracted YouTube metadata dictionary is named `yt_data`. To prevent fatal `NameError: name 'yt_meta' is not defined` when no custom thumbnail file is provided, **always** write:
+```python
+yt_meta_info = locals().get("yt_data") or locals().get("yt_meta")
+if not thumbnail_path and yt_meta_info and yt_meta_info.get("thumbnail_url"):
+    ...
+```
+
+### Rule 4: Vercel 4.5 MB Payload Limit & 1.5 MB Audio Chunks
+Vercel Serverless Functions enforce a strict **4.5 MB hard cap** on request bodies.
+* In `app.js` and `public/app.js`:
+  ```javascript
+  const UPLOAD_CHUNK_SIZE = 1.5 * 1024 * 1024; // 1.5 MB raw = ~2.0 MB in Base64 (100% safe)
+  ```
+* NEVER raise `UPLOAD_CHUNK_SIZE` above 2.0 MB.
+* The Python runner (`core/youtube_extractor.py`) automatically sorts and reassembles parts (`.part000`, `.part001`, ...) into full audio before transcription.
+
+### Rule 5: Client-Side Canvas Image Compression (No Raw Image Uploads)
+* **Thumbnails**: All thumbnails must be processed via `imageFileToJpegBase64()` onto a canvas scaled to YouTube standard **1280×720** at 88% JPEG quality (~200 KB).
+* **Speaker Cutouts**: All PNG cutouts larger than 1.5 MB must be scaled down via `processCutoutToBase64()` to max **1200×1200** on a transparent canvas (~300 KB – 600 KB).
+* Never upload raw camera/phone photos directly to `/api/upload`.
+
+### Rule 6: YouTube Anti-Bot Bypass
+GitHub Actions cloud runners (AWS us-east-1 / Azure datacenter IPs) are often blocked by YouTube when running `yt-dlp` directly.  
+* Mitigation: Pre-stage/upload audio chunks from the dashboard into `data/incoming_audio/<video_id>_audio.mp3.part*`.
+* `core/youtube_extractor.py` checks `data/incoming_audio/` first and bypasses YouTube downloading entirely.
+
+### Rule 7: Non-Interactive Git & Safe Secret Handling
+* Never hardcode unmasked OAuth Client Secrets or Tokens in public markdown files (triggers GitHub Push Protection `GH013`).
+* Use `gh api` or `gh secret set` for remote operations to avoid Windows Git Credential Manager interactive modal freezes.
+
+---
+
+## 3. Google Cloud OAuth Uploader Apps
+
+| App Name | Google Cloud Project | Client ID | Scope | Channels Assigned |
+| :--- | :--- | :--- | :--- | :--- |
+| **Uploader 1** | Fleet Original App | *(Stored in GCP Console)* | `youtube.upload`, `youtube.force-ssl` | Sabiduría Diaria, Mejora Día a Día, El Arte de la Psique 2.0, Mente Libre, Mente en Calma, Entre Fases, Esencia Femenina, Amor Propio y Paz |
+| **Uploader 2** | `Youtube-auto` | `706811083131-m6og9jgfe4vuf56t4dhiac3fvgglrndt.apps.googleusercontent.com` | `youtube.upload`, `youtube.force-ssl` | **Sabiduría Estoica** (Hasaan Khokhar), **Sabiduría Femenina 2026** (Brother), **Despertar Emocional** (Ali Khan Ghaleja), **Mente Femenina** |
+
+---
+
+## 4. Master Channel & Member Directory
+
+| Channel Name | Owner | Badge | Handle | Primary Speaker | Repository | OAuth App | Dashboard Username |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Sabiduría Diaria** | Ayub (Fleet Admin) | `FLAGSHIP` | `@sabiduriadiaria-g6p` | Dra. Nazareth Castellanos | `ayubkhokhar7733/youtube-motivational` | **App 1** | `admin` |
+| **Sabiduría Estoica** | Hasaan Khokhar (Nephew) | `FAMILY` | `@SabiduriaEstoica-z1n` | Walter Riso | `ayubkhokhar7733/channel-sabiduria-estoica` | **App 2** | `hasaan` / `nephew` |
+| **Sabiduría Femenina 2026** | Brother | `FAMILY` | `@SabiduriaFemenina2026` | Nilda Chiaraviglio | `ayubkhokhar7733/channel-sabiduria-femenina` | **App 2** | `brother` |
+| **Despertar Emocional** | Ali Khan Ghaleja | `FRIEND` | `@despertaremocionallec` | Nilda Chiaraviglio | `ayubkhokhar7733/channel-espacio-femenino` | **App 2** | `ali` / `espacio` |
+| **Mente Femenina** | Family Member | `FAMILY` | `@MenteFemenina-p1y` | Nilda Chiaraviglio & Expertas | `ayubkhokhar7733/channel-mente-femenina` | **App 2** | `mente` |
+| **Mejora Día a Día** | Zahid Khurshid | `FAMILY` | `@betterdaybyday0` | Dra. Nazareth Castellanos | `ayubkhokhar7733/channel-mejora-dia-a-dia` | **App 1** | `zahid` |
+| **El Arte de la Psique 2.0** | Shafqat Chadiyo | `FAMILY` | `@elartedelapsique2.0` | Carl Jung | `ayubkhokhar7733/channel-el-arte-psique` | **App 1** | `shafqat` |
+| **Mente Libre** | Jam Irshad | `FAMILY` | `@mentelibre2027` | Walter Riso | `ayubkhokhar7733/channel-mente-libre` | **App 1** | `irshad` |
+| **Mente en Calma** | Zeeshan Mushir | `FRIEND` | `@MenteEnCalmaofficials` | Dra. Marian Rojas Estapé | `ayubkhokhar7733/channel-mente-en-calma` | **App 1** | `zeeshan` |
+| **Entre Fases e Aprendizados** | Waqar Chandiyo | `FAMILY` | `@EntreFases-b9x` | Especialistas em Dev Pessoal | `ayubkhokhar7733/channel-entre-fases` | **App 1** | `waqar` / `entrefases` |
+| **Esencia Femenina oficial** | Family Member | `FAMILY` | `@mrxEF804` | Nilda Chiaraviglio & Expertas | `ayubkhokhar7733/channel-esencia-femenina` | **App 1** | `esencia` |
+| **Amor Propio y Paz** | Rashid Bukhari | `FAMILY` | `@AmorPropioyPaz-k8u` | Dra. Nazareth Castellanos | `ayubkhokhar7733/channel-amor-propio-paz` | **App 1** | `rashid` |
+
+---
+
+## 5. Required Repository Secrets (Standard 6-Secret Stack)
+
+Every repurposing repository requires these secrets configured in GitHub Actions:
+1. `YOUTUBE_CLIENT_ID` — Google OAuth Client ID for assigned app (App 1 or App 2).
+2. `YOUTUBE_CLIENT_SECRET` — Google OAuth Client Secret for assigned app.
+3. `YOUTUBE_REFRESH_TOKEN` — Permanent refresh token for the specific channel.
+4. `GROQ_API_KEY` — Shared Groq key for Whisper transcription and metadata spinning.
+5. `PEXELS_API_KEY` — Shared Pexels key for video clips and photos.
+6. `PIXABAY_API_KEY` — Shared Pixabay key for fallback visuals.
+
+---
+
+## 6. Chronological History & Changelog
+
+| Date | Category | Description | Status |
+| :--- | :--- | :--- | :--- |
+| **2026-11-19** | Architecture | Initialized Fleet Automation System and multi-channel dispatcher. | Completed |
+| **2026-11-20** | Channels | Integrated Sabiduría Femenina and Esencia Femenina channels. | Completed |
+| **2026-11-21** | Uploader | Configured Uploader 2 (`Youtube-auto`) for secondary family capacity. | Completed |
+| **2026-11-22** | Automation | Solved YouTube runner anti-bot block by introducing `data/incoming_audio/` chunking. | Completed |
+| **2026-11-22** | Channels | Published 3 full lectures (72m, 81m, 93m) for Brother channel (`Sabiduría Femenina 2026`). | Completed |
+| **2026-11-22** | Channels | Added Hasaan Khokhar (`Sabiduría Estoica`), configured Walter Riso speaker cutout. | Completed |
+| **2026-11-23** | Channels | Integrated Despertar Emocional (`@despertaremocionallec`) for Ali Khan Ghaleja on Uploader 2. | Completed |
+| **2026-11-23** | Bugfix | **Fixed HTTP 413 on Vercel**: Reduced audio chunks from 3MB to 1.5MB; added automatic canvas downscaling for thumbnails (1280x720) and cutouts (1200x1200). | Fixed & Deployed |
+| **2026-11-23** | Channels | Scaffolded and registered **Mente Femenina** (`@MenteFemenina-p1y`) on Uploader 2. | Configured |
+| **2026-11-24** | Bugfix | **Fixed SyntaxError on Hasaan's Repo**: Removed duplicate bracket `]` at line 376 in `metadata_generator.py`. | Fixed & Deployed |
+| **2026-11-24** | Bugfix | **Fixed NameError on Hasaan's Repo**: Fixed `yt_meta` -> `yt_data` in `pipeline.py` thumbnail enhancer across all 4 repos. | Fixed & Deployed |
+| **2026-11-24** | Resilience | Added multi-model fallback (`llama-3.1-8b-instant`, `llama-3.3-70b-versatile`, `llama3-70b-8192`) in `metadata_generator.py`. | Fixed & Deployed |
+| **2026-11-24** | Architecture | Established `FLEET_BLUEPRINT.md`, `GEMINI.md`, and `AGENTS.md` as mandatory pre-execution rules. | Active |
