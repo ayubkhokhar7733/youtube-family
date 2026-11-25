@@ -2,8 +2,8 @@
   "admin": {
     "id": "admin",
     "name": "Ayub (Fleet Admin)",
-    "password": "Ayub@420420",
-    "magicKey": "master-admin-fleet-key-7733",
+    "password": "FleetAdmin#2026!99",
+    "magicKey": "master-admin-fleet-9941-ayub",
     "isAdmin": true,
     "channels": [
       "*"

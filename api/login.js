@@ -1,6 +1,9 @@
 import fs from 'fs';
 import path from 'path';
+import crypto from 'crypto';
 import { authenticateUser, authenticateMagicKey, USERS } from './users.js';
+
+const TOKEN_SECRET = process.env.AUTH_SECRET || process.env.GITHUB_TOKEN || 'fleet-hmac-secret-2026-ayub';
 
 function getChannelsForUser(user) {
   try {
@@ -18,17 +21,24 @@ function getChannelsForUser(user) {
 }
 
 export function createToken(userId) {
-  const payload = {
+  const payload = Buffer.from(JSON.stringify({
     uid: userId,
     ts: Date.now()
-  };
-  return Buffer.from(JSON.stringify(payload)).toString('base64url');
+  })).toString('base64url');
+  const sig = crypto.createHmac('sha256', TOKEN_SECRET).update(payload).digest('hex');
+  return `${payload}.${sig}`;
 }
 
 export function verifyToken(token) {
-  if (!token) return null;
+  if (!token || !token.includes('.')) return null;
   try {
-    const json = Buffer.from(token, 'base64url').toString('utf-8');
+    const [payload, sig] = token.split('.');
+    if (!payload || !sig) return null;
+    const expectedSig = crypto.createHmac('sha256', TOKEN_SECRET).update(payload).digest('hex');
+    if (sig.length !== expectedSig.length || !crypto.timingSafeEqual(Buffer.from(sig), Buffer.from(expectedSig))) {
+      return null;
+    }
+    const json = Buffer.from(payload, 'base64url').toString('utf-8');
     const data = JSON.parse(json);
     if (data && data.uid && USERS[data.uid]) {
       return USERS[data.uid];

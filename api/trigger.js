@@ -41,6 +41,37 @@ export default async function handler(req, res) {
     return res.status(400).json({ error: 'GitHub Token required on server or in request.' });
   }
 
+  // Enforce 1-video-per-day limit for non-admin users (Admin can upload unlimited)
+  if (!user.isAdmin && !(user.channels && user.channels.includes('*'))) {
+    try {
+      const runsUrl = `https://api.github.com/repos/${repo}/actions/workflows/${workflow}/runs?per_page=10`;
+      const runsRes = await fetch(runsUrl, {
+        headers: {
+          'Accept': 'application/vnd.github+json',
+          'Authorization': `Bearer ${masterGhToken}`,
+          'X-GitHub-Api-Version': '2022-11-28',
+          'User-Agent': 'Vercel-Fleet-Studio',
+        }
+      });
+      if (runsRes.ok) {
+        const runsData = await runsRes.json();
+        const todayUtc = new Date().toISOString().slice(0, 10);
+        const alreadyRanToday = (runsData.workflow_runs || []).some(r => {
+          const runDate = (r.created_at || '').slice(0, 10);
+          const isActiveOrSuccess = r.status === 'in_progress' || r.status === 'queued' || r.conclusion === 'success';
+          return runDate === todayUtc && isActiveOrSuccess;
+        });
+        if (alreadyRanToday) {
+          return res.status(429).json({
+            error: 'Daily limit reached: Only 1 video per day is allowed per channel. Please try again tomorrow or contact the Fleet Admin.'
+          });
+        }
+      }
+    } catch (e) {
+      console.warn('Daily limit check warning:', e.message);
+    }
+  }
+
   const ghUrl = `https://api.github.com/repos/${repo}/actions/workflows/${workflow}/dispatches`;
 
   try {
