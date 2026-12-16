@@ -22,6 +22,14 @@ export const DEFAULT_USERS = {
     magicKey: "nephew-sabiduria-estoica-6214",
     isAdmin: false,
     channels: ["sabiduria_estoica"]
+  },
+  waqar2: {
+    id: "waqar2",
+    name: "Waqar Hussain 2",
+    password: "waqar2026",
+    magicKey: "waqar2-hussain-4821",
+    isAdmin: false,
+    channels: ["waqar_hussain_2"]
   }
 };
 

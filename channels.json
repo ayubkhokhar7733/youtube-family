@@ -64,6 +64,16 @@
       "color": "teal",
       "badge": "FRIEND",
       "channel_id": "UCgjRY6xBcT3ZJ7f8vcQBWeg"
+    },
+    {
+      "id": "waqar_hussain_2",
+      "name": "Waqar Hussain 2",
+      "owner": "Waqar Hussain 2",
+      "handle": "UC-0Ej6drNoe5H-VV687GsUg",
+      "channel_id": "UC-0Ej6drNoe5H-VV687GsUg",
+      "repo": "ayubkhokhar7733/channel-waqar-hussain-2",
+      "speaker": "Nilda Chiaraviglio",
+      "schedule_hours": 72
     }
   ]
 }
