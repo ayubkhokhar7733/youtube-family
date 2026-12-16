@@ -92,6 +92,7 @@ GitHub Actions cloud runners (AWS us-east-1 / Azure datacenter IPs) are often bl
 | **Mente en Calma** | Zeeshan Mushir | `FRIEND` | `@MenteEnCalmaofficials` | Dra. Marian Rojas Estapé | `ayubkhokhar7733/channel-mente-en-calma` | **App 1** | `zeeshan` |
 | **Entre Fases e Aprendizados** | Waqar Chandiyo | `FAMILY` | `@EntreFases-b9x` | Especialistas em Dev Pessoal | `ayubkhokhar7733/channel-entre-fases` | **App 1** | `waqar` / `entrefases` |
 | **Esencia Femenina oficial** | Family Member | `FAMILY` | `@mrxEF804` | Nilda Chiaraviglio & Expertas | `ayubkhokhar7733/channel-esencia-femenina` | **App 1** | `esencia` |
+| **Waqar Hussain 2** | Waqar Hussain 2 | `FAMILY` | `UC-0Ej6drNoe5H-VV687GsUg` | Nilda Chiaraviglio | `ayubkhokhar7733/channel-waqar-hussain-2` | **App 1** | `waqar2` / `waqar2026` |
 | **Amor Propio y Paz** | Rashid Bukhari | `FAMILY` | `@AmorPropioyPaz-k8u` | Dra. Nazareth Castellanos | `ayubkhokhar7733/channel-amor-propio-paz` | **App 1** | `rashid` |
 
 ---
