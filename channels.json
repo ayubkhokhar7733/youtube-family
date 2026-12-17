@@ -74,6 +74,23 @@
       "repo": "ayubkhokhar7733/channel-waqar-hussain-2",
       "speaker": "Nilda Chiaraviglio",
       "schedule_hours": 72
+    },
+    {
+      "id": "entre_fases",
+      "name": "Entre Fases e Aprendizados",
+      "owner": "Waqar Chandiyo",
+      "handle": "@EntreFases-b9x",
+      "channel_id": "UCsATd5NyooXnnSilgY0FK4Q",
+      "speaker": "Especialistas em Desenvolvimento Pessoal",
+      "language": "pt",
+      "niche": "Desenvolvimento Pessoal & Autoconhecimento",
+      "schedule_hours": 72,
+      "prime_time_utc": 18,
+      "repo": "ayubkhokhar7733/channel-entre-fases",
+      "workflow": "repurpose.yml",
+      "is_public_repo": true,
+      "color": "amber",
+      "badge": "FAMILY"
     }
   ]
 }

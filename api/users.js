@@ -30,6 +30,14 @@ export const DEFAULT_USERS = {
     magicKey: "waqar2-hussain-4821",
     isAdmin: false,
     channels: ["waqar_hussain_2"]
+  },
+  waqar: {
+    id: "waqar",
+    name: "Waqar Chandiyo (Entre Fases)",
+    password: "fases2026",
+    magicKey: "waqar-entre-fases-5819",
+    isAdmin: false,
+    channels: ["entre_fases"]
   }
 };
 

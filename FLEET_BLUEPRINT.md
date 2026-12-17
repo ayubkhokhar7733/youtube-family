@@ -141,6 +141,7 @@ Every repurposing repository requires these secrets configured in GitHub Actions
 | **2026-12-07** | Content | **Triggered Brother Video `V_IqOvTpdfg`**: Staged 11 audio chunks (~31.4MB, 34.3m, Nazareth Castellanos) and 1080p enhanced thumbnail in commit `7feda08`, and launched `repurpose.yml` workflow on `channel-sabiduria-femenina` (Run `47862587352`). | Running |
 | **2026-12-15** | Fleet Maintenance | **Pruned Inactive Channels (3-Day Activity Audit)**: Removed 8 inactive channels (`entre_fases`, `mejora_dia_a_dia`, `el_arte_psique`, `mente_libre`, `mente_en_calma`, `sabiduria_femenina`, `amor_propio_paz`, `mente_femenina`) from `channels.json`, `users.json`, and `api/users.js`. Remaining: **2 channels on App 1** (`Sabiduría Diaria`, `Esencia Femenina oficial`) and **2 channels on App 2** (`Sabiduría Estoica`, `Despertar Emocional`). | Completed |
 | **2026-12-16** | Channels | **Registered & Authorized Waqar Hussain 2 (`UC-0Ej6drNoe5H-VV687GsUg`)**: Added `waqar_hussain_2` & user `waqar2` to dashboard (`channels.json`, `users.json`, `api/users.js`), created private repo `ayubkhokhar7733/channel-waqar-hussain-2`, exchanged OAuth code on **App 1**, and injected `YOUTUBE_CLIENT_ID`, `YOUTUBE_CLIENT_SECRET`, and `YOUTUBE_REFRESH_TOKEN`. | Verified & Active |
+| **2026-12-17** | Channels | **Restored Entre Fases e Aprendizados (`entre_fases`)**: Re-added Waqar Chandiyo (`waqar` / `fases2026`, `@EntreFases-b9x`, `ayubkhokhar7733/channel-entre-fases`) to `channels.json`, `users.json`, and `api/users.js`. | Active |
 
 
 
