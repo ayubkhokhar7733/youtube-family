@@ -1989,7 +1989,12 @@ document.addEventListener("DOMContentLoaded", () => {
       if (filenameLabel) filenameLabel.textContent = `Uploading ${file.name}...`;
 
       try {
-        const [owner, repo] = activeChannel.repo.split("/");
+        if (!activeChannel || !activeChannel.repo) {
+        alert("No active channel selected. Please refresh the page and select your channel first.");
+        return;
+      }
+
+      const [owner, repo] = activeChannel.repo.split("/");
         const b64 = await processCutoutToBase64(file);
         await githubUpsertFile(
           owner,
@@ -2353,6 +2358,11 @@ document.addEventListener("DOMContentLoaded", () => {
       const vid = extractYoutubeId(url);
       if ((selectedAudioFile || selectedThumbFile) && !vid) {
         alert("Please paste a valid YouTube URL before uploading an MP3 or thumbnail.");
+        return;
+      }
+
+      if (!activeChannel || !activeChannel.repo) {
+        alert("No active channel selected. Please refresh the page and select your channel first.");
         return;
       }
 
