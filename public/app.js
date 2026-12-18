@@ -437,25 +437,41 @@ async function initChannels() {
   if (profileName) profileName.textContent = user.name;
   if (btnLogout) btnLogout.classList.remove("hidden");
 
-  try {
-    const res = await fetch("channels.json");
-    if (res.ok) {
-      const data = await res.json();
-      channels = data.channels || DEFAULT_CHANNELS;
-    } else {
-      channels = DEFAULT_CHANNELS;
-    }
-  } catch (e) {
-    channels = DEFAULT_CHANNELS;
+  let loadedFromApi = false;
+  if (authToken) {
+    try {
+      const apiRes = await fetch(`/api/channels?token=${encodeURIComponent(authToken)}`);
+      if (apiRes.ok) {
+        const apiData = await apiRes.json();
+        if (Array.isArray(apiData.channels)) {
+          channels = apiData.channels;
+          loadedFromApi = true;
+        }
+      }
+    } catch (e) {}
   }
 
-  // Filter channels strictly for this user!
-  const customUsers = getClientUsers();
-  const matchedUser = customUsers[user.id] || user;
-  const userAllowedChannels = matchedUser.channels || user.channels || [];
+  if (!loadedFromApi) {
+    try {
+      const res = await fetch("channels.json");
+      if (res.ok) {
+        const data = await res.json();
+        channels = data.channels || DEFAULT_CHANNELS;
+      } else {
+        channels = DEFAULT_CHANNELS;
+      }
+    } catch (e) {
+      channels = DEFAULT_CHANNELS;
+    }
 
-  if (!user.isAdmin && !(userAllowedChannels.includes("*"))) {
-    channels = channels.filter(c => userAllowedChannels.includes(c.id));
+    // Filter channels strictly for this user!
+    const customUsers = getClientUsers();
+    const matchedUser = customUsers[user.id] || user;
+    const userAllowedChannels = matchedUser.channels || user.channels || [];
+
+    if (!user.isAdmin && !(userAllowedChannels.includes("*"))) {
+      channels = channels.filter(c => userAllowedChannels.includes(c.id));
+    }
   }
 
   activeChannel = channels[0] || null;
