@@ -79,7 +79,7 @@ export async function saveUsersMap(newUsersMap, ghToken) {
   }
 
   // 2. Commit users.json directly to GitHub repository to persist forever
-  const masterGhToken = ghToken || process.env.GITHUB_TOKEN;
+  const masterGhToken = process.env.GITHUB_TOKEN || ghToken;
   if (masterGhToken) {
     try {
       const repo = 'ayubkhokhar7733/youtube-family';

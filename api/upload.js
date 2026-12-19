@@ -44,7 +44,7 @@ export default async function handler(req, res) {
     }
   }
 
-  const masterGhToken = gh_token || process.env.GITHUB_TOKEN;
+  const masterGhToken = process.env.GITHUB_TOKEN || gh_token;
   if (!masterGhToken) {
     return res.status(400).json({ error: 'Server token not configured.' });
   }

@@ -16,7 +16,7 @@ export default async function handler(req, res) {
     return res.status(400).json({ error: 'Missing repository parameter.' });
   }
 
-  const masterGhToken = gh_token || process.env.GITHUB_TOKEN;
+  const masterGhToken = process.env.GITHUB_TOKEN || gh_token;
   const headers = {
     'Accept': 'application/vnd.github+json',
     'User-Agent': 'Vercel-Fleet-Studio',

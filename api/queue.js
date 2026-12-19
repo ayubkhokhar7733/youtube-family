@@ -155,7 +155,7 @@ export default async function handler(req, res) {
     }
 
     const channelMeta = channels.find(c => normalizeChannelId(c.id) === normId) || { id: channelId };
-    const masterGhToken = req.query.gh_token || process.env.GITHUB_TOKEN;
+    const masterGhToken = process.env.GITHUB_TOKEN || req.query.gh_token;
 
     // Try GitHub first for fresh live cloud state, then local file
     let queue = null;
@@ -190,7 +190,7 @@ export default async function handler(req, res) {
     }
 
     const channelMeta = channels.find(c => normalizeChannelId(c.id) === normId) || { id: channel };
-    const masterGhToken = gh_token || process.env.GITHUB_TOKEN;
+    const masterGhToken = process.env.GITHUB_TOKEN || gh_token;
 
     // Get current queue & file info
     let queue = [];
