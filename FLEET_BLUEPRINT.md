@@ -144,7 +144,7 @@ Every repurposing repository requires these secrets configured in GitHub Actions
 | **2026-12-16** | Channels | **Registered & Authorized Waqar Hussain 2 (`UC-0Ej6drNoe5H-VV687GsUg`)**: Added `waqar_hussain_2` & user `waqar2` to dashboard (`channels.json`, `users.json`, `api/users.js`), created private repo `ayubkhokhar7733/channel-waqar-hussain-2`, exchanged OAuth code on **App 1**, and injected `YOUTUBE_CLIENT_ID`, `YOUTUBE_CLIENT_SECRET`, and `YOUTUBE_REFRESH_TOKEN`. | Verified & Active |
 | **2026-12-17** | Channels | **Restored Entre Fases e Aprendizados (`entre_fases`)**: Re-added Waqar Chandiyo (`waqar` / `fases2026`, `@EntreFases-b9x`, `ayubkhokhar7733/channel-entre-fases`) to `channels.json`, `users.json`, and `api/users.js`. | Active |
 | **2026-12-19** | Content | **Triggered Waqar 1 Video `AOSKhAwD8us`**: Staged 3 audio chunks (~8.3MB, 9.1m, Walter Riso) and 1080p enhanced thumbnail in commit `2736bc9`, and launched `repurpose.yml` workflow on `channel-entre-fases` (Run `50393080323`). | Completed (Success) |
-| **2026-12-19** | Channels | **Registered Amir Chandiyo (`UC8WgIibFswQ4x9tUs9UwEKg`)**: Added `amir_chandiyo` & user `amir` (`amir2026`) to `channels.json`, `users.json`, `api/users.js` on **App 1**; awaiting OAuth callback. | Pending OAuth |
+| **2026-12-19** | Channels | **Registered & Authorized Amir Chandiyo (`UC8WgIibFswQ4x9tUs9UwEKg`)**: Added `amir_chandiyo` & user `amir` (`amir2026`) to `channels.json`, `users.json`, `api/users.js`, created private repo `ayubkhokhar7733/channel-amir-chandiyo` (`322bbd7`), exchanged OAuth on **App 1**, and injected all 6 secrets. | Verified & Active |
 
 
 
