@@ -91,6 +91,23 @@
       "is_public_repo": true,
       "color": "amber",
       "badge": "FAMILY"
+    },
+    {
+      "id": "amir_chandiyo",
+      "name": "Amir Chandiyo",
+      "owner": "Amir Chandiyo",
+      "handle": "UC8WgIibFswQ4x9tUs9UwEKg",
+      "channel_id": "UC8WgIibFswQ4x9tUs9UwEKg",
+      "repo": "ayubkhokhar7733/channel-amir-chandiyo",
+      "speaker": "Walter Riso",
+      "language": "en",
+      "niche": "Self-Love, Psychology & Relationships",
+      "schedule_hours": 72,
+      "prime_time_utc": 16,
+      "workflow": "repurpose.yml",
+      "is_public_repo": false,
+      "color": "blue",
+      "badge": "FAMILY"
     }
   ]
 }
