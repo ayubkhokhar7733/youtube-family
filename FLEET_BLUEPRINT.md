@@ -146,6 +146,7 @@ Every repurposing repository requires these secrets configured in GitHub Actions
 | **2026-12-19** | Content | **Triggered Waqar 1 Video `AOSKhAwD8us`**: Staged 3 audio chunks (~8.3MB, 9.1m, Walter Riso) and 1080p enhanced thumbnail in commit `2736bc9`, and launched `repurpose.yml` workflow on `channel-entre-fases` (Run `50393080323`). | Completed (Success) |
 | **2026-12-19** | Channels | **Registered & Authorized Amir Chandiyo (`UC8WgIibFswQ4x9tUs9UwEKg`)**: Added `amir_chandiyo` & user `amir` (`amir2026`) to `channels.json`, `users.json`, `api/users.js`, created private repo `ayubkhokhar7733/channel-amir-chandiyo` (`322bbd7`), exchanged OAuth on **App 1**, and injected all 6 secrets. | Verified & Active |
 | **2026-12-21** | Channels | **Replaced Ali's Channel (`espacio_femenino` -> `despierta_tu_actitud`)**: Removed `Despertar Emocional` (`@despertaremocionallec`), registered **Despierta Tu Actitud** (`@despiertatuactitud`, `ali` / `ali2026`, `FAMILY`), created private repo `ayubkhokhar7733/channel-despierta-tu-actitud` (`0422f9c`), exchanged OAuth on **App 1**, and injected all 6 secrets. | Verified & Active |
+| **2026-12-21** | Bugfix | **Pushed Pipeline & `repurpose.yml` to `channel-waqar-hussain-2`**: Added the missing cloud repurposing pipeline and `.github/workflows/repurpose.yml` (commit `82d5fda`) while preserving Waqar's uploaded audio/thumbnail/cutout assets. | Fixed & Deployed |
 
 
 
