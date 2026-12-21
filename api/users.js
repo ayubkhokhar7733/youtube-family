@@ -46,6 +46,14 @@ export const DEFAULT_USERS = {
     magicKey: "amir-chandiyo-7492",
     isAdmin: false,
     channels: ["amir_chandiyo"]
+  },
+  ali: {
+    id: "ali",
+    name: "Ali Khan Ghaleja",
+    password: "ali2026",
+    magicKey: "ali-despierta-actitud-3914",
+    isAdmin: false,
+    channels: ["despierta_tu_actitud"]
   }
 };
 

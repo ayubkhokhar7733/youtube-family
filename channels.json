@@ -49,23 +49,6 @@
       "badge": "FAMILY"
     },
     {
-      "id": "espacio_femenino",
-      "name": "Despertar Emocional",
-      "owner": "Ali Khan Ghaleja",
-      "handle": "@despertaremocionallec",
-      "speaker": "Nilda Chiaraviglio",
-      "language": "es",
-      "niche": "Psicología Práctica & Crecimiento Emocional",
-      "schedule_hours": 72,
-      "prime_time_utc": 16,
-      "repo": "ayubkhokhar7733/channel-espacio-femenino",
-      "workflow": "repurpose.yml",
-      "is_public_repo": true,
-      "color": "teal",
-      "badge": "FRIEND",
-      "channel_id": "UCgjRY6xBcT3ZJ7f8vcQBWeg"
-    },
-    {
       "id": "waqar_hussain_2",
       "name": "Waqar Hussain 2",
       "owner": "Waqar Hussain 2",
@@ -107,6 +90,22 @@
       "workflow": "repurpose.yml",
       "is_public_repo": false,
       "color": "blue",
+      "badge": "FAMILY"
+    },
+    {
+      "id": "despierta_tu_actitud",
+      "name": "Despierta Tu Actitud",
+      "owner": "Ali Khan Ghaleja",
+      "handle": "@despiertatuactitud",
+      "speaker": "Nilda Chiaraviglio",
+      "language": "es",
+      "niche": "Psicología Práctica & Crecimiento Emocional",
+      "schedule_hours": 72,
+      "prime_time_utc": 16,
+      "repo": "ayubkhokhar7733/channel-despierta-tu-actitud",
+      "workflow": "repurpose.yml",
+      "is_public_repo": false,
+      "color": "teal",
       "badge": "FAMILY"
     }
   ]
