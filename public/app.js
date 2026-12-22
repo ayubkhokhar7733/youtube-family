@@ -828,8 +828,18 @@ async function triggerWorkflow(params) {
     if (apiRes.ok) {
       return { success: true, owner, repo, workflowFile };
     }
+    let serverErr = `Server returned HTTP ${apiRes.status}`;
+    try {
+      const errData = await apiRes.json();
+      if (errData && errData.error) serverErr = errData.error;
+    } catch (_) {}
+    // Never swallow real API errors (429 daily limit, 401/403 auth, 404 missing workflow, 5xx GitHub error)
+    throw new Error(serverErr);
   } catch (e) {
-    // Fall back to direct client GitHub dispatch
+    if (e && e.message && !/failed to fetch|networkerror/i.test(e.message)) {
+      throw e;
+    }
+    // Only fall back to direct client GitHub dispatch on actual network failures
   }
 
   // 2. Direct client GitHub dispatch fallback
