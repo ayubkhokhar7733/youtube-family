@@ -148,6 +148,7 @@ Every repurposing repository requires these secrets configured in GitHub Actions
 | **2026-12-21** | Channels | **Replaced Ali's Channel (`espacio_femenino` -> `despierta_tu_actitud`)**: Removed `Despertar Emocional` (`@despertaremocionallec`), registered **Despierta Tu Actitud** (`@despiertatuactitud`, `ali` / `ali2026`, `FAMILY`), created private repo `ayubkhokhar7733/channel-despierta-tu-actitud` (`0422f9c`), exchanged OAuth on **App 1**, and injected all 6 secrets. | Verified & Active |
 | **2026-12-21** | Bugfix | **Pushed Pipeline & `repurpose.yml` to `channel-waqar-hussain-2`**: Added the missing cloud repurposing pipeline and `.github/workflows/repurpose.yml` (commit `82d5fda`) while preserving Waqar's uploaded audio/thumbnail/cutout assets. | Fixed & Deployed |
 | **2026-12-22** | Bugfix | **Fixed Masked `/api/trigger` Error Messages in `public/app.js`**: Stopped `triggerWorkflow()` from swallowing real HTTP errors (like `429 Daily limit reached`, `401/403`, `404`, `500`) and replacing them with `"Unable to trigger workflow. Please check server connection."`. Verified Vercel `/api/trigger` and `/api/runs` are healthy across active repos. | Fixed & Deployed |
+| **2026-12-22** | Automation | **Created Ali Ghaleja (`Despierta Tu Actitud`) Daily Queue & Cron**: Saved 6 queued YouTube URLs (`cziyT2_s_ZA`, `N4AP1TqD-TQ`, `73rp2FXLn_M`, `RFKFOBQLHss`, `G-1ibk4zbk4`, `Mt8YzPv-Gek`) in `ali_queue.json` and scheduled a daily cron job to push 1 video/day (up to 2-3 if other uploaders are idle) to `channel-despierta-tu-actitud`. | Active |
 
 
 
