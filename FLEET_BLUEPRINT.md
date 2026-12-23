@@ -94,6 +94,7 @@ GitHub Actions cloud runners (AWS us-east-1 / Azure datacenter IPs) are often bl
 | **Esencia Femenina oficial** | Family Member | `FAMILY` | `@mrxEF804` | Nilda Chiaraviglio & Expertas | `ayubkhokhar7733/channel-esencia-femenina` | **App 1** | `esencia` |
 | **Waqar Hussain 2** | Waqar Hussain 2 | `FAMILY` | `UC-0Ej6drNoe5H-VV687GsUg` | Nilda Chiaraviglio | `ayubkhokhar7733/channel-waqar-hussain-2` | **App 1** | `waqar2` / `waqar2026` |
 | **Amir Chandiyo** | Amir Chandiyo | `FAMILY` | `UC8WgIibFswQ4x9tUs9UwEKg` | Walter Riso | `ayubkhokhar7733/channel-amir-chandiyo` | **App 1** | `amir` / `amir2026` |
+| **Amor Sin Apego** | Ishaq Shaheen | `FAMILY` | `@amorsinapegooficial` | Walter Riso | `ayubkhokhar7733/channel-amor-sin-apego` | **App 1** | `ishaq` / `ishaq2026` |
 | **Amor Propio y Paz** | Rashid Bukhari | `FAMILY` | `@AmorPropioyPaz-k8u` | Dra. Nazareth Castellanos | `ayubkhokhar7733/channel-amor-propio-paz` | **App 1** | `rashid` |
 
 ---

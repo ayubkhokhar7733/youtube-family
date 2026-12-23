@@ -54,6 +54,14 @@ export const DEFAULT_USERS = {
     magicKey: "ali-despierta-actitud-3914",
     isAdmin: false,
     channels: ["despierta_tu_actitud"]
+  },
+  ishaq: {
+    id: "ishaq",
+    name: "Ishaq Shaheen",
+    password: "ishaq2026",
+    magicKey: "ishaq-amor-sin-apego-6482",
+    isAdmin: false,
+    channels: ["amor_sin_apego"]
   }
 };
 

@@ -107,6 +107,22 @@
       "is_public_repo": false,
       "color": "teal",
       "badge": "FAMILY"
+    },
+    {
+      "id": "amor_sin_apego",
+      "name": "Amor Sin Apego",
+      "owner": "Ishaq Shaheen",
+      "handle": "@amorsinapegooficial",
+      "speaker": "Walter Riso",
+      "language": "es",
+      "niche": "Psicología del Amor, Desapego & Dignidad",
+      "schedule_hours": 72,
+      "prime_time_utc": 16,
+      "repo": "ayubkhokhar7733/channel-amor-sin-apego",
+      "workflow": "repurpose.yml",
+      "is_public_repo": false,
+      "color": "emerald",
+      "badge": "FAMILY"
     }
   ]
 }
