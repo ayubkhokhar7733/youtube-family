@@ -5,7 +5,7 @@
   "repo": "ayubkhokhar7733/channel-despierta-tu-actitud",
   "speaker": "Nilda Chiaraviglio",
   "queue": [
-    { "id": "cziyT2_s_ZA", "url": "https://www.youtube.com/watch?v=cziyT2_s_ZA", "status": "pending", "run_id": null, "triggered_at": null },
+    { "id": "cziyT2_s_ZA", "url": "https://www.youtube.com/watch?v=cziyT2_s_ZA", "status": "triggered", "run_id": "51250366473", "triggered_at": "2026-12-23T04:48:00Z" },
     { "id": "N4AP1TqD-TQ", "url": "https://www.youtube.com/watch?v=N4AP1TqD-TQ", "status": "pending", "run_id": null, "triggered_at": null },
     { "id": "73rp2FXLn_M", "url": "https://www.youtube.com/watch?v=73rp2FXLn_M", "status": "pending", "run_id": null, "triggered_at": null },
     { "id": "RFKFOBQLHss", "url": "https://www.youtube.com/watch?v=RFKFOBQLHss", "status": "pending", "run_id": null, "triggered_at": null },
