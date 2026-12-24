@@ -84,7 +84,7 @@ GitHub Actions cloud runners (AWS us-east-1 / Azure datacenter IPs) are often bl
 | **Sabiduría Diaria** | Ayub (Fleet Admin) | `FLAGSHIP` | `@sabiduriadiaria-g6p` | Dra. Nazareth Castellanos | `ayubkhokhar7733/youtube-motivational` | **App 1** | `admin` |
 | **Sabiduría Estoica** | Hasaan Khokhar (Nephew) | `FAMILY` | `@SabiduriaEstoica-z1n` | Walter Riso | `ayubkhokhar7733/channel-sabiduria-estoica` | **App 2** | `hasaan` / `nephew` |
 | **Sabiduría Femenina 2026** | Brother | `FAMILY` | `@SabiduriaFemenina2026` | Nilda Chiaraviglio | `ayubkhokhar7733/channel-sabiduria-femenina` | **App 2** | `brother` |
-| **Despierta Tu Actitud** | Ali Khan Ghaleja | `FAMILY` | `@despiertatuactitud` | Nilda Chiaraviglio | `ayubkhokhar7733/channel-despierta-tu-actitud` | **App 1** | `ali` / `ali2026` |
+| **Despierta Tu Actitud** | Ali Khan Ghaleja | `FAMILY` | `@despiertatuactitud` | Víctor Küppers | `ayubkhokhar7733/channel-despierta-tu-actitud` | **App 1** | `ali` / `ali2026` |
 | **Mente Femenina** | Family Member | `FAMILY` | `@MenteFemenina-p1y` (`UCoCU8HysMQH4E0sRFLvMIpQ`) | Nilda Chiaraviglio & Expertas | `ayubkhokhar7733/channel-mente-femenina` | **App 2** | `mente` |
 | **Mejora Día a Día** | Zahid Khurshid | `FAMILY` | `@betterdaybyday0` | Dra. Nazareth Castellanos | `ayubkhokhar7733/channel-mejora-dia-a-dia` | **App 1** | `zahid` |
 | **El Arte de la Psique 2.0** | Shafqat Chadiyo | `FAMILY` | `@elartedelapsique2.0` | Carl Jung | `ayubkhokhar7733/channel-el-arte-psique` | **App 1** | `shafqat` |
@@ -151,6 +151,7 @@ Every repurposing repository requires these secrets configured in GitHub Actions
 | **2026-12-22** | Bugfix | **Fixed Masked `/api/trigger` Error Messages in `public/app.js`**: Stopped `triggerWorkflow()` from swallowing real HTTP errors (like `429 Daily limit reached`, `401/403`, `404`, `500`) and replacing them with `"Unable to trigger workflow. Please check server connection."`. Verified Vercel `/api/trigger` and `/api/runs` are healthy across active repos. | Fixed & Deployed |
 | **2026-12-22** | Automation | **Created Ali Ghaleja (`Despierta Tu Actitud`) Daily Queue & Cron**: Saved 6 queued YouTube URLs (`cziyT2_s_ZA`, `N4AP1TqD-TQ`, `73rp2FXLn_M`, `RFKFOBQLHss`, `G-1ibk4zbk4`, `Mt8YzPv-Gek`) in `ali_queue.json` and scheduled a daily cron job to push 1 video/day (up to 2-3 if other uploaders are idle) to `channel-despierta-tu-actitud`. | Active |
 | **2026-12-24** | Channels | **Registered & Authorized Ishaq Shaheen (`Amor Sin Apego` / `@amorsinapegooficial`)**: Added `amor_sin_apego` & user `ishaq` (`ishaq2026`) to `channels.json`, `users.json`, `api/users.js`, created private repo `ayubkhokhar7733/channel-amor-sin-apego` (`4d5e4b6`), exchanged OAuth on **App 1**, and injected all 6 secrets. | Verified & Active |
+| **2026-12-24** | Bugfix | **Fixed Ali Ghaleja (`Despierta Tu Actitud`) Speaker Name**: Changed speaker from `Nilda Chiaraviglio` to `Víctor Küppers` in `channels.json`, `ali_queue.json`, and `FLEET_BLUEPRINT.md`. | Fixed |
 
 
 
