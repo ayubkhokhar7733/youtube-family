@@ -116,7 +116,7 @@
       "speaker": "Walter Riso",
       "language": "es",
       "niche": "Psicología del Amor, Desapego & Dignidad",
-      "schedule_hours": 72,
+      "schedule_hours": 24,
       "prime_time_utc": 16,
       "repo": "ayubkhokhar7733/channel-amor-sin-apego",
       "workflow": "repurpose.yml",

@@ -152,6 +152,7 @@ Every repurposing repository requires these secrets configured in GitHub Actions
 | **2026-12-22** | Automation | **Created Ali Ghaleja (`Despierta Tu Actitud`) Daily Queue & Cron**: Saved 6 queued YouTube URLs (`cziyT2_s_ZA`, `N4AP1TqD-TQ`, `73rp2FXLn_M`, `RFKFOBQLHss`, `G-1ibk4zbk4`, `Mt8YzPv-Gek`) in `ali_queue.json` and scheduled a daily cron job to push 1 video/day (up to 2-3 if other uploaders are idle) to `channel-despierta-tu-actitud`. | Active |
 | **2026-12-24** | Channels | **Registered & Authorized Ishaq Shaheen (`Amor Sin Apego` / `@amorsinapegooficial`)**: Added `amor_sin_apego` & user `ishaq` (`ishaq2026`) to `channels.json`, `users.json`, `api/users.js`, created private repo `ayubkhokhar7733/channel-amor-sin-apego` (`4d5e4b6`), exchanged OAuth on **App 1**, and injected all 6 secrets. | Verified & Active |
 | **2026-12-24** | Bugfix | **Fixed Ali Ghaleja (`Despierta Tu Actitud`) Speaker Name**: Changed speaker from `Nilda Chiaraviglio` to `Víctor Küppers` in `channels.json`, `ali_queue.json`, and `FLEET_BLUEPRINT.md`. | Fixed |
+| **2026-12-24** | Content | **Triggered Ishaq Shaheen (`Amor Sin Apego`) Video `f3YgDBC9L-w`**: Saved permanent Walter Riso cutout, switched schedule to daily (`24h`), staged 9 audio chunks (~24.4MB, 26.7m) + 1080p thumbnail (`b4fd1ea`), and launched Run `51595709887` scheduled for `2026-12-24T16:00:00Z` (9:00 PM PKT). | Running |
 
 
 
