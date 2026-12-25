@@ -1,0 +1,16 @@
+{
+  "owner": "Ishaq Shaheen",
+  "channel": "Amor Sin Apego",
+  "handle": "@amorsinapegooficial",
+  "repo": "ayubkhokhar7733/channel-amor-sin-apego",
+  "speaker": "Walter Riso",
+  "source_channel": "https://www.youtube.com/channel/UCMXmX01zKV7Ffp_zBUTwJcA",
+  "queue": [
+    { "id": "Zmb2X4yMGWI", "url": "https://www.youtube.com/watch?v=Zmb2X4yMGWI", "duration": "26:24", "status": "triggered", "run_id": "51808775045", "scheduled_at": "2026-12-26T16:00:00Z" },
+    { "id": "bMZrCC5B7UY", "url": "https://www.youtube.com/watch?v=bMZrCC5B7UY", "duration": "26:00", "status": "pending", "run_id": null, "scheduled_at": null },
+    { "id": "Cf9hb1plWLg", "url": "https://www.youtube.com/watch?v=Cf9hb1plWLg", "duration": "11:52", "status": "pending", "run_id": null, "scheduled_at": null },
+    { "id": "Nn8IlTR2ins", "url": "https://www.youtube.com/watch?v=Nn8IlTR2ins", "duration": "11:19", "status": "pending", "run_id": null, "scheduled_at": null },
+    { "id": "ZnB4ye3hx0Y", "url": "https://www.youtube.com/watch?v=ZnB4ye3hx0Y", "duration": "8:06", "status": "pending", "run_id": null, "scheduled_at": null },
+    { "id": "CSpMUPmrPFA", "url": "https://www.youtube.com/watch?v=CSpMUPmrPFA", "duration": "1:10:41", "status": "pending", "run_id": null, "scheduled_at": null }
+  ]
+}
