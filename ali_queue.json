@@ -9,7 +9,7 @@
     { "id": "N4AP1TqD-TQ", "url": "https://www.youtube.com/watch?v=N4AP1TqD-TQ", "status": "triggered", "run_id": "51550550743", "triggered_at": "2026-12-24T08:58:00Z" },
     { "id": "73rp2FXLn_M", "url": "https://www.youtube.com/watch?v=73rp2FXLn_M", "status": "triggered", "run_id": "51827567616", "triggered_at": "2026-12-25T18:14:00Z" },
     { "id": "RFKFOBQLHss", "url": "https://www.youtube.com/watch?v=RFKFOBQLHss", "status": "triggered", "run_id": "51916441602", "triggered_at": "2026-12-26T07:36:00Z" },
-    { "id": "G-1ibk4zbk4", "url": "https://www.youtube.com/watch?v=G-1ibk4zbk4", "status": "pending", "run_id": null, "triggered_at": null },
+    { "id": "G-1ibk4zbk4", "url": "https://www.youtube.com/watch?v=G-1ibk4zbk4", "status": "triggered", "run_id": "51960486083", "triggered_at": "2026-12-26T14:21:00Z" },
     { "id": "Mt8YzPv-Gek", "url": "https://www.youtube.com/watch?v=Mt8YzPv-Gek", "status": "pending", "run_id": null, "triggered_at": null }
   ]
 }
