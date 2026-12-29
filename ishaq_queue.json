@@ -6,11 +6,305 @@
   "speaker": "Walter Riso",
   "source_channel": "https://www.youtube.com/channel/UCMXmX01zKV7Ffp_zBUTwJcA",
   "queue": [
-    { "id": "Zmb2X4yMGWI", "url": "https://www.youtube.com/watch?v=Zmb2X4yMGWI", "duration": "26:24", "status": "triggered", "run_id": "51808775045", "scheduled_at": "2026-12-26T16:00:00Z" },
-    { "id": "bMZrCC5B7UY", "url": "https://www.youtube.com/watch?v=bMZrCC5B7UY", "duration": "26:00", "status": "triggered", "run_id": "51916450252", "scheduled_at": "2026-12-26T07:36:00Z" },
-    { "id": "Cf9hb1plWLg", "url": "https://www.youtube.com/watch?v=Cf9hb1plWLg", "duration": "11:52", "status": "triggered", "run_id": "51959033692", "scheduled_at": "2026-12-26T14:09:00Z" },
-    { "id": "Nn8IlTR2ins", "url": "https://www.youtube.com/watch?v=Nn8IlTR2ins", "duration": "11:19", "status": "triggered", "run_id": "52063000632", "scheduled_at": "2026-12-27T05:30:00Z" },
-    { "id": "ZnB4ye3hx0Y", "url": "https://www.youtube.com/watch?v=ZnB4ye3hx0Y", "duration": "8:06", "status": "triggered", "run_id": "52238304946", "scheduled_at": "2026-12-28T06:18:00Z" },
-    { "id": "CSpMUPmrPFA", "url": "https://www.youtube.com/watch?v=CSpMUPmrPFA", "duration": "1:10:41", "status": "triggered", "run_id": "52455168938", "scheduled_at": "2026-12-29T05:16:00Z" }
+    {
+      "id": "uqVpym_feOY",
+      "url": "https://www.youtube.com/watch?v=uqVpym_feOY",
+      "title": "¿Por qué nos apegamos a la persona equivocada? – Walter Riso | Oficial",
+      "duration": "52:50",
+      "views": 885000,
+      "status": "pending",
+      "run_id": null,
+      "scheduled_at": null
+    },
+    {
+      "id": "Jn4r74DdVTM",
+      "url": "https://www.youtube.com/watch?v=Jn4r74DdVTM",
+      "title": "Soltar, desapegarse y dejar ir - Walter Riso | Oficial",
+      "duration": "18:59",
+      "views": 511000,
+      "status": "pending",
+      "run_id": null,
+      "scheduled_at": null
+    },
+    {
+      "id": "FFfDUGwEr38",
+      "url": "https://www.youtube.com/watch?v=FFfDUGwEr38",
+      "title": "Si pasa esto... No es amor - Walter Riso | Oficial",
+      "duration": "17:01",
+      "views": 407000,
+      "status": "pending",
+      "run_id": null,
+      "scheduled_at": null
+    },
+    {
+      "id": "4BHsjZj5iLM",
+      "url": "https://www.youtube.com/watch?v=4BHsjZj5iLM",
+      "title": "Superaras lo de tu ex, solo será un recuerdo - Walter Riso",
+      "duration": "9:45",
+      "views": 291000,
+      "status": "pending",
+      "run_id": null,
+      "scheduled_at": null
+    },
+    {
+      "id": "YgL6F838eiM",
+      "url": "https://www.youtube.com/watch?v=YgL6F838eiM",
+      "title": "5 Errores que atentan contra el amor saludable",
+      "duration": "40:45",
+      "views": 200000,
+      "status": "pending",
+      "run_id": null,
+      "scheduled_at": null
+    },
+    {
+      "id": "8-gKtCB2bl4",
+      "url": "https://www.youtube.com/watch?v=8-gKtCB2bl4",
+      "title": "Propuestas para salvarte, cuando ya no te quieren - Walter Riso | Oficial",
+      "duration": "18:08",
+      "views": 168000,
+      "status": "pending",
+      "run_id": null,
+      "scheduled_at": null
+    },
+    {
+      "id": "v7JHimdm4-4",
+      "url": "https://www.youtube.com/watch?v=v7JHimdm4-4",
+      "title": "Mendigar amor, la trampa que achica tu autoestima - Walter Riso | Oficial",
+      "duration": "24:42",
+      "views": 166000,
+      "status": "pending",
+      "run_id": null,
+      "scheduled_at": null
+    },
+    {
+      "id": "7ctCR2AcoSg",
+      "url": "https://www.youtube.com/watch?v=7ctCR2AcoSg",
+      "title": "El aplauso interior: celebra quién eres - Walter Riso | Oficial",
+      "duration": "14:35",
+      "views": 138000,
+      "status": "pending",
+      "run_id": null,
+      "scheduled_at": null
+    },
+    {
+      "id": "tKZQ7rfYLtk",
+      "url": "https://www.youtube.com/watch?v=tKZQ7rfYLtk",
+      "title": "¿Qué hacemos con la soledad afectiva? - Walter Riso",
+      "duration": "16:33",
+      "views": 137000,
+      "status": "pending",
+      "run_id": null,
+      "scheduled_at": null
+    },
+    {
+      "id": "UvY6EMMenRo",
+      "url": "https://www.youtube.com/watch?v=UvY6EMMenRo",
+      "title": "Cómo saber si estás con un narcisista - Walter Riso | Oficial",
+      "duration": "23:33",
+      "views": 100000,
+      "status": "pending",
+      "run_id": null,
+      "scheduled_at": null
+    },
+    {
+      "id": "eCM2sZOygO4",
+      "url": "https://www.youtube.com/watch?v=eCM2sZOygO4",
+      "title": "No te enredes con hombres que no quieren comprometerse - Walter Riso | Oficial",
+      "duration": "26:31",
+      "views": 97000,
+      "status": "pending",
+      "run_id": null,
+      "scheduled_at": null
+    },
+    {
+      "id": "htdMaqLeGPU",
+      "url": "https://www.youtube.com/watch?v=htdMaqLeGPU",
+      "title": "Si no existes para el otro ¿Cómo aguantas esa tortura? - Walter Riso | Oficial",
+      "duration": "15:14",
+      "views": 90000,
+      "status": "pending",
+      "run_id": null,
+      "scheduled_at": null
+    },
+    {
+      "id": "dKzO72UJuEo",
+      "url": "https://www.youtube.com/watch?v=dKzO72UJuEo",
+      "title": "Me cansé de ti - Walter Riso",
+      "duration": "13:21",
+      "views": 82000,
+      "status": "pending",
+      "run_id": null,
+      "scheduled_at": null
+    },
+    {
+      "id": "0Rhssd9q4vE",
+      "url": "https://www.youtube.com/watch?v=0Rhssd9q4vE",
+      "title": "Que nadie te robe el presente - Walter Riso",
+      "duration": "13:39",
+      "views": 76000,
+      "status": "pending",
+      "run_id": null,
+      "scheduled_at": null
+    },
+    {
+      "id": "vWtkIgyBk-Q",
+      "url": "https://www.youtube.com/watch?v=vWtkIgyBk-Q",
+      "title": "Sin amor propio, el amor se vuelve tóxico - Walter Riso | Oficial",
+      "duration": "25:31",
+      "views": 69000,
+      "status": "pending",
+      "run_id": null,
+      "scheduled_at": null
+    },
+    {
+      "id": "Su6N9R26pVE",
+      "url": "https://www.youtube.com/watch?v=Su6N9R26pVE",
+      "title": "Toma el control de tu vida",
+      "duration": "11:07",
+      "views": 67000,
+      "status": "pending",
+      "run_id": null,
+      "scheduled_at": null
+    },
+    {
+      "id": "l-hi1u9qB-8",
+      "url": "https://www.youtube.com/watch?v=l-hi1u9qB-8",
+      "title": "No estás cansado/a de mendigar amor - Walter Riso | Oficial",
+      "duration": "16:41",
+      "views": 67000,
+      "status": "pending",
+      "run_id": null,
+      "scheduled_at": null
+    },
+    {
+      "id": "8fT6MZ-oFkI",
+      "url": "https://www.youtube.com/watch?v=8fT6MZ-oFkI",
+      "title": "Cómo tener confianza en uno mismo - Walter Riso | Oficial",
+      "duration": "13:23",
+      "views": 58000,
+      "status": "pending",
+      "run_id": null,
+      "scheduled_at": null
+    },
+    {
+      "id": "h3VhdxgtDIo",
+      "url": "https://www.youtube.com/watch?v=h3VhdxgtDIo",
+      "title": "No busques alivio en la misma herida - Walter Riso | Oficial",
+      "duration": "14:32",
+      "views": 48000,
+      "status": "pending",
+      "run_id": null,
+      "scheduled_at": null
+    },
+    {
+      "id": "JVrQYL2W35s",
+      "url": "https://www.youtube.com/watch?v=JVrQYL2W35s",
+      "title": "Me aparto porque no es mi lucha",
+      "duration": "4:26",
+      "views": 47000,
+      "status": "pending",
+      "run_id": null,
+      "scheduled_at": null
+    },
+    {
+      "id": "zsgkbQv5GFA",
+      "url": "https://www.youtube.com/watch?v=zsgkbQv5GFA",
+      "title": "Sorpresa e indignación - Walter Riso | Oficial",
+      "duration": "10:03",
+      "views": 43000,
+      "status": "pending",
+      "run_id": null,
+      "scheduled_at": null
+    },
+    {
+      "id": "Dz_jXH6VTJc",
+      "url": "https://www.youtube.com/watch?v=Dz_jXH6VTJc",
+      "title": "Amores insípidos - Walter Riso",
+      "duration": "8:24",
+      "views": 42000,
+      "status": "pending",
+      "run_id": null,
+      "scheduled_at": null
+    },
+    {
+      "id": "dOgLZHB3iAg",
+      "url": "https://www.youtube.com/watch?v=dOgLZHB3iAg",
+      "title": "Soberanía cognitiva, cuando la cabeza vuelve a su lugar - Walter Riso | Oficial",
+      "duration": "28:45",
+      "views": 40000,
+      "status": "pending",
+      "run_id": null,
+      "scheduled_at": null
+    },
+    {
+      "id": "EyXUgHCLH_c",
+      "url": "https://www.youtube.com/watch?v=EyXUgHCLH_c",
+      "title": "Cuatro razones para no seguir con una relación - Walter Riso | Oficial",
+      "duration": "9:13",
+      "views": 38000,
+      "status": "pending",
+      "run_id": null,
+      "scheduled_at": null
+    },
+    {
+      "id": "XQB7-9nNpmM",
+      "url": "https://www.youtube.com/watch?v=XQB7-9nNpmM",
+      "title": "Aunque te asustes: Es posible amar dos personas a la vez - Walter Riso",
+      "duration": "7:30",
+      "views": 36000,
+      "status": "pending",
+      "run_id": null,
+      "scheduled_at": null
+    },
+    {
+      "id": "iJaXaiLwmDM",
+      "url": "https://www.youtube.com/watch?v=iJaXaiLwmDM",
+      "title": "La cobardía enferma - Walter Riso",
+      "duration": "10:36",
+      "views": 35000,
+      "status": "pending",
+      "run_id": null,
+      "scheduled_at": null
+    },
+    {
+      "id": "dZjcV4iZAUI",
+      "url": "https://www.youtube.com/watch?v=dZjcV4iZAUI",
+      "title": "Vampiros emocionales: personas que te chupan la energía - Walter Riso | Oficial",
+      "duration": "23:04",
+      "views": 34000,
+      "status": "pending",
+      "run_id": null,
+      "scheduled_at": null
+    },
+    {
+      "id": "EI9i-aBy4Fg",
+      "url": "https://www.youtube.com/watch?v=EI9i-aBy4Fg",
+      "title": "Del yo que depende, a un yo valiente - Walter Riso | Oficial",
+      "duration": "20:41",
+      "views": 34000,
+      "status": "pending",
+      "run_id": null,
+      "scheduled_at": null
+    },
+    {
+      "id": "unAxdlgA8BI",
+      "url": "https://www.youtube.com/watch?v=unAxdlgA8BI",
+      "title": "Entendiendo el apego - Walter Riso",
+      "duration": "7:17",
+      "views": 28000,
+      "status": "pending",
+      "run_id": null,
+      "scheduled_at": null
+    },
+    {
+      "id": "cO33RyPqooQ",
+      "url": "https://www.youtube.com/watch?v=cO33RyPqooQ",
+      "title": "No te confundas: amar no siempre es lo que crees - Walter Riso | Oficial",
+      "duration": "20:49",
+      "views": 28000,
+      "status": "pending",
+      "run_id": null,
+      "scheduled_at": null
+    }
   ]
 }
